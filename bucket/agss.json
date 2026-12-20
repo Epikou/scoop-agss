@@ -1,5 +1,5 @@
 {
-    "version": "2.0.0",
+    "version": "2.0.4",
     "description": "Syncs game saves and app settings between your PCs and handhelds through a folder you own.",
     "homepage": "https://github.com/Epikou/AutoGameSoftwareSync",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Epikou/AutoGameSoftwareSync/releases/download/v2.0.0/AutoGameSoftwareSync-v2.0.0-win-x64.zip",
-            "hash": "49ccc2972b98947aa193a99874f5b0569cc4316f2b6503ea3f82338b54441020"
+            "url": "https://github.com/Epikou/AutoGameSoftwareSync/releases/download/v2.0.4/AutoGameSoftwareSync-v2.0.4-win-x64.zip",
+            "hash": "cf123ecf31d5b26da739e596e39f05db56a990a452c65cb0dd16bfc3b81b3b21"
         }
     },
     "bin": "AutoGameSoftwareSync.exe",
